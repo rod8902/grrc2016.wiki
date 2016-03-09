@@ -5,7 +5,7 @@ bzr branch lp:~psyke83/+junk/pulseaudio-equalizer
 버그2
 아이콘버그 아이콘 아무거나 만들어서 바꿔치기     
 
-실행순서
+실행순서                 
 1. pulseaudio 실행 hyunju1@ubuntu:~$ pulseaudio -C             
 2. hyunju1@ubuntu:~$ pulseaudio-equalizer enable                
 3. python pulseaudio-equalizer.py              
