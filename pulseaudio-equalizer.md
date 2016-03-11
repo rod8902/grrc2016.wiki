@@ -9,3 +9,7 @@ bzr branch lp:~psyke83/+junk/pulseaudio-equalizer
 1. pulseaudio 실행 hyunju1@ubuntu:~$ pulseaudio -C             
 2. hyunju1@ubuntu:~$ pulseaudio-equalizer enable                
 3. python pulseaudio-equalizer.py              
+
+
+ladspa plugin       
+http://askubuntu.com/questions/43950/how-can-i-apply-a-ladspa-plugin-to-a-pulseaudio-stream
