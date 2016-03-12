@@ -13,4 +13,5 @@ bzr branch lp:~psyke83/+junk/pulseaudio-equalizer
 
 ladspa plugin       
 http://askubuntu.com/questions/43950/how-can-i-apply-a-ladspa-plugin-to-a-pulseaudio-stream                 
-http://tap-plugins.sourceforge.net/                     
+http://tap-plugins.sourceforge.net/               
+https://www.ab9il.net/software-defined-radio/software-audio-processing.html       
