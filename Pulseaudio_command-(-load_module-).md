@@ -1,10 +1,10 @@
-After pacmd ...
+After run pacmd ... <br/>
 
 ## < Format >
-> load-module module-ladspa-sink sink_name=<yourname> master=<sinkname> plugin=<plugin> label=<label> control=<option1>,<option2>,[...]
+ > load-module module-ladspa-sink sink_name=<yourname> master=<sinkname> plugin=<plugin> label=<label> control=<option1>,<option2>,[...]
 
 How to know <sink_name>?
->>> list-sinks 
+list-sinks 
 
 
 ## Examples 
