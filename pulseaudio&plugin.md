@@ -18,4 +18,5 @@ https://www.ab9il.net/software-defined-radio/software-audio-processing.html
 http://users.suse.com/~mana/alsa090_howto.html                
 
 ladspa plugin tap_pitch                           
-git clone https://github.com/tomszilagyi/tap-plugins.git             
+git clone https://github.com/tomszilagyi/tap-plugins.git          
+README 보고 하면 됌ㅇㅅㅇ 매우 간단   
