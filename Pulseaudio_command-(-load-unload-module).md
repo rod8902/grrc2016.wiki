@@ -1,10 +1,10 @@
 After run pacmd ... <br/>
 ## Command
-list-modules
+list-modules <br/>
 unload_module <module_number>
 
 ## Format
-> **load-module module-ladspa-sink sink_name=<yourname> master=<sinkname> plugin=<plugin> label=<label> control=<option1>,<option2>,[...]**
+**load-module module-ladspa-sink sink_name=<yourname> master=<sinkname> plugin=<plugin> label=<label> control=<option1>,<option2>,[...]**
 
 How to know <sink_name>?
 list-sinks 
