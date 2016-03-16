@@ -6,7 +6,11 @@ https://www.quantstart.com/articles/Installing-Nvidia-CUDA-on-Ubuntu-14-04-for-L
 sudo apt-get install cuda 대신 sudo apt-get install cuda-6-5
 
 ### Trouble Shooting                    
-/usr/bin/ld could not find -lnvcuvid                    
+- /usr/bin/ld could not find -lnvcuvid  
+find / -name libnvcuvid.* 해서
+make 할 때, LIBRARY_PATH=/usr/lib/nvidia-352:$LIBRARY_PATH make                
+cf) https://devtalk.nvidia.com/default/topic/617414/-solved-cuda-driver-version-is-insufficient-for-cuda-runtime-version-fedora-18-rpmfusion-driver/                    
+https://devtalk.nvidia.com/default/topic/769578/cuda-6-5-cannot-find-lnvcuvid/              
 
 ### CMSIS-DSP       
 -site          
