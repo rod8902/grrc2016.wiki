@@ -8,3 +8,6 @@ sudo apt-get install cuda 대신 sudo apt-get install cuda-6-5
 ### Trouble Shooting                    
 /usr/bin/ld could not find -lnvcuvid                    
 
+### CMSIS-DSP       
+fir low pass filter usage                
+https://www.youtube.com/watch?v=JXE3GzNDM2c
