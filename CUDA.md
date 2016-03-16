@@ -9,5 +9,7 @@ sudo apt-get install cuda 대신 sudo apt-get install cuda-6-5
 /usr/bin/ld could not find -lnvcuvid                    
 
 ### CMSIS-DSP       
-fir low pass filter usage                
+-site          
+https://www.keil.com/pack/doc/CMSIS/DSP/html/group___f_i_r_l_p_f.html                  
+-fir low pass filter usage                
 https://www.youtube.com/watch?v=JXE3GzNDM2c
