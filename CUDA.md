@@ -20,3 +20,8 @@ https://devtalk.nvidia.com/default/topic/769578/cuda-6-5-cannot-find-lnvcuvid/ <
 https://www.keil.com/pack/doc/CMSIS/DSP/html/group___f_i_r_l_p_f.html                  
 -fir low pass filter usage                
 https://www.youtube.com/watch?v=JXE3GzNDM2c
+
+### cuda compile 
+nvcc -c xxx.cu
+gcc main.c xxx.o -L/usr/local/cuda/lib64 -lcuadrt 
+
