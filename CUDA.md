@@ -10,7 +10,10 @@ sudo apt-get install cuda 대신 sudo apt-get install cuda-6-5
 find / -name libnvcuvid.* 해서
 make 할 때, LIBRARY_PATH=/usr/lib/nvidia-352:$LIBRARY_PATH make                
 cf) https://devtalk.nvidia.com/default/topic/617414/-solved-cuda-driver-version-is-insufficient-for-cuda-runtime-version-fedora-18-rpmfusion-driver/                    
-https://devtalk.nvidia.com/default/topic/769578/cuda-6-5-cannot-find-lnvcuvid/              
+https://devtalk.nvidia.com/default/topic/769578/cuda-6-5-cannot-find-lnvcuvid/ <br/>
+- ./devicequery 명령어 실행시 <br/> 
+[Error] no CUDA-capable device is detected <br/>
+[해결방법] 우분투 reboot             
 
 ### CMSIS-DSP       
 -site          
