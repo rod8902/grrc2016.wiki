@@ -22,6 +22,6 @@ https://www.keil.com/pack/doc/CMSIS/DSP/html/group___f_i_r_l_p_f.html
 https://www.youtube.com/watch?v=JXE3GzNDM2c
 
 ### CUDA COMPILE
-nvcc -c xxx.cu
+nvcc -c xxx.cu <br/>
 gcc main.c xxx.o -L/usr/local/cuda/lib64 -lcuadrt 
 
