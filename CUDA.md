@@ -26,3 +26,6 @@ nvcc -c xxx.cu <br/>
 gcc main.c xxx.o -L/usr/local/cuda/lib64 -lcuadrt 
 ->g++ vector_addition.cpp kernel.o -I/usr/local/cuda/include/ -L/usr/local/cuda/lib64 -lcudart
 
+
+### CUDA Share Lib                               
+http://stackoverflow.com/questions/17278932/cuda-shared-library-linking-undefined-reference-to-cudaregisterlinkedbinary
