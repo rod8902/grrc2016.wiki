@@ -28,4 +28,9 @@ gcc main.c xxx.o -L/usr/local/cuda/lib64 -lcuadrt
 
 
 ### CUDA Shared Library                                        
-http://stackoverflow.com/questions/17278932/cuda-shared-library-linking-undefined-reference-to-cudaregisterlinkedbinary
+http://stackoverflow.com/questions/17278932/cuda-shared-library-linking-undefined-reference-to-cudaregisterlinkedbinary                            
+
+
+### CUDA & LADSPA                           
+error: a value of type “void *” cannot be assigned to an entity of type “float *”                
+->명시적으로 타입캐스팅 해줄것!
