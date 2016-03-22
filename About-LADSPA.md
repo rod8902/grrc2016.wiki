@@ -16,3 +16,7 @@ Compiling is straightforward and requires no special libraries or other dependen
 <br/>
 Set the LADSPA_PATH environment variable with this command: <br/>
 `export LADSPA_PATH=/usr/local/lib/ladspa`
+
+### when load taplugin module, what control option means?
+http://askubuntu.com/questions/43950/how-can-i-apply-a-ladspa-plugin-to-a-pulseaudio-stream
+<br/><br/>
