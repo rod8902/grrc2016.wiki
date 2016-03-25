@@ -17,7 +17,7 @@ load-module module-ladspa-sink sink_name=ladspa_out master=alsa_output.pci-0000_
 <br/><br/>
 load-module module-ladspa-sink sink_name=ladspa_out master=alsa_output.pci-0000_00_1b.0.analog-stereo plugin=tap_vibrato label=tap_vibrato control=30,20,20,20
 <br/><br/>
-load-module module-udev-detect module-ladspa-sink sink_name=ladspa_out master=alsa_output.pci-0000_00_1b.0.analog-stereo plugin=tap_firlpf label=tap_firlpf control=0,0,0,0              
+load-module module-ladspa-sink sink_name=ladspa_out master=alsa_output.pci-0000_00_1b.0.analog-stereo plugin=tap_firlpf label=tap_firlpf control=500
 
 ## Log          
 cat /var/log/syslog* | grep -i pulse
