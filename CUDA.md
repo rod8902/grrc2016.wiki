@@ -28,7 +28,8 @@ gcc main.c xxx.o -L/usr/local/cuda/lib64 -lcuadrt
 
 
 ### CUDA Shared Library                                        
-http://stackoverflow.com/questions/17278932/cuda-shared-library-linking-undefined-reference-to-cudaregisterlinkedbinary                            
+http://stackoverflow.com/questions/17278932/cuda-shared-library-linking-undefined-reference-to-cudaregisterlinkedbinary                
+https://devtalk.nvidia.com/default/topic/395049/shared-library-creation-/                                
 
 
 ### CUDA & LADSPA                           
