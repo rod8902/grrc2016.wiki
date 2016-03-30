@@ -35,3 +35,8 @@ https://devtalk.nvidia.com/default/topic/395049/shared-library-creation-/
 ### CUDA & LADSPA                           
 error: a value of type “void *” cannot be assigned to an entity of type “float *”                
 ->명시적으로 타입캐스팅 해줄것!
+
+
+### CUDA & JACK                     
+http://www.zamaudio.com/?p=380                
+https://jonghyunkim816.wordpress.com/2014/09/26/ubuntu-14-04-jack-audio-%EC%84%A4%EC%A0%95/
