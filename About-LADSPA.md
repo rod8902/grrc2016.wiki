@@ -11,6 +11,8 @@ http://www.linuxdevcenter.com/pub/a/linux/2001/02/02/ladspa.html
 ### ladspa-sdk source code 
 http://packages.ubuntu.com/source/trusty/ladspa-sdk
 
+Dependencies : g++ sndfile-programs 
+
 First, go to the LADSPA home page to pick up the latest SDK. Download the tarball (ladspa_sdk.tgz) to your $HOME directory, unpack it with tar xzvf ladspa_sdk.tgz. Next go into your new LADSPA_SDK/src directory and run make to build the sample plug-ins and utilities. <br/> <br/>
 Compiling is straightforward and requires no special libraries or other dependencies. When the compiler is finished, become root (su root) and run make install. <br/> 
 <br/>
