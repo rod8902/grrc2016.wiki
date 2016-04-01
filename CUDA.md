@@ -39,4 +39,5 @@ error: a value of type “void *” cannot be assigned to an entity of type “f
 
 ### CUDA & JACK                     
 http://www.zamaudio.com/?p=380                
-https://jonghyunkim816.wordpress.com/2014/09/26/ubuntu-14-04-jack-audio-%EC%84%A4%EC%A0%95/
+https://jonghyunkim816.wordpress.com/2014/09/26/ubuntu-14-04-jack-audio-%EC%84%A4%EC%A0%95/               
+https://github.com/overtone/overtone/wiki/Installing-and-starting-jack                 
