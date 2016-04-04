@@ -8,7 +8,10 @@ https://jonghyunkim816.wordpress.com/2014/09/26/ubuntu-14-04-jack-audio-%EC%84%A
 -/etc/security/limits.conf, /etc/security/limits.d/audio.conf 파일 수정정
 
 ###pulseaudio 대신 jack 실행하게 설정                 
-https://www.youtube.com/watch?v=6J-RQudJx30 참조                     
+https://jonghyunkim816.wordpress.com/2014/09/26/ubuntu-14-04-jack-audio-%EC%84%A4%EC%A0%95/ 참조             
+-module-jack-
+
+
 
 ###실행                
 qjackctl                
