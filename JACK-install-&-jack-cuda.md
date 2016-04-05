@@ -23,7 +23,13 @@ http://www.zamaudio.com/?p=380 참조
 
 ###qjackctl setting(사람마다 다를수도, 현주셋팅값)                       
 
+Realtime 체크
+Frames/Period 2048                
+Sample Rate 44100              
+Periods/Buffer 2               
+Port Maximum 256              
+Timeout 500
 
-file:///home/tjdguswn/Desktop/Screenshot%20from%202016-04-05%2012:41:18.png
+
 
                    
