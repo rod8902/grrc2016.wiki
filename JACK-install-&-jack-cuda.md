@@ -21,10 +21,10 @@ qjackctl
 http://www.zamaudio.com/?p=380 참조                              
 -git hj 브랜치에서 다운로드!(Makefile 과 cpp파일 조금 수정함, Makefile은 cuda경로 고쳐주기)                                           
 
-###qjackctl setting(사람마다 다를수도, 현주셋팅값)                       
-
-Realtime 체크
-Frames/Period 2048                
+###qjackctl setting                      
+(사람마다 다를수도, 현주셋팅값)               
+Realtime 체크                      
+Frames/Period 2048                 
 Sample Rate 44100              
 Periods/Buffer 2               
 Port Maximum 256              
