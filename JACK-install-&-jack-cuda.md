@@ -21,5 +21,9 @@ qjackctl
 http://www.zamaudio.com/?p=380 참조                              
 -git hj 브랜치에서 다운로드!(Makefile 과 cpp파일 조금 수정함, Makefile은 cuda경로 고쳐주기)                                           
 
+###qjackctl setting(사람마다 다를수도, 현주셋팅값)                       
+
+
+file:///home/tjdguswn/Desktop/Screenshot%20from%202016-04-05%2012:41:18.png
 
                    
