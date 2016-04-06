@@ -5,7 +5,7 @@ trouble shooting
 
 ##fatal error: ‘NULL’ was not declared in this scope                                 
 trouble shooting                                 
-'#'include <cstddef> 추가, c++에서 NULL은 예약어아님!                                 
+\#include <cstddef> 추가, c++에서 NULL은 예약어아님!                                 
 
 
 
