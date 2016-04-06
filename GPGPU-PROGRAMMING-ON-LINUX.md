@@ -1,1 +1,0 @@
-GPGPU Programming linux tutorial 
