@@ -10,22 +10,22 @@ http://blog.daum.net/bagjunggyu/66
 ### CUDA install
 https://www.quantstart.com/articles/Installing-Nvidia-CUDA-on-Ubuntu-14-04-for-Linux-GPU-Computing        
 - sudo apt-get install cuda 대신 sudo apt-get install cuda-6-5
-1) sudo apt-get install build-essential
-2) wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/cuda-repo-ubuntu1404_6.5-14_amd64.deb
-3) sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_amd64.deb
-4) sudo apt-get update
-5) sudo apt-get install cuda-6-5
-6) vim ~/.bashrc
-Add next..
-export PATH=/usr/local/cuda-6.5/bin:$PATH
-export LD_LIBRARY_PATH=/usr/local/cuda-6.5/lib64:$LD_LIBRARY_PATH
-end
-7) source ~/.bashrc
-8) cuda-install-samples-6.5.sh <target_directory>
-9) cd <target_directory>/NVIDIA_CUDA-6.5_Samples
-10) make
-11) cd bin/x86_64/linux/release
-12) ./deviceQuery
+1) sudo apt-get install build-essential <br/>
+2) wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/cuda-repo-ubuntu1404_6.5-14_amd64.deb<br/>
+3) sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_amd64.deb<br/>
+4) sudo apt-get update<br/>
+5) sudo apt-get install cuda-6-5<br/>
+6) vim ~/.bashrc<br/>
+Add next..<br/>
+export PATH=/usr/local/cuda-6.5/bin:$PATH<br/>
+export LD_LIBRARY_PATH=/usr/local/cuda-6.5/lib64:$LD_LIBRARY_PATH<br/>
+end<br/>
+7) source ~/.bashrc<br/>
+8) cuda-install-samples-6.5.sh <target_directory><br/>
+9) cd <target_directory>/NVIDIA_CUDA-6.5_Samples<br/>
+10) make<br/>
+11) cd bin/x86_64/linux/release<br/>
+12) ./deviceQuery<br/>
 
 ### Trouble Shooting                    
 - /usr/bin/ld could not find -lnvcuvid  
