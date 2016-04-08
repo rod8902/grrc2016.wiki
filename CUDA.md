@@ -21,8 +21,8 @@ export PATH=/usr/local/cuda-6.5/bin:$PATH<br/>
 export LD_LIBRARY_PATH=/usr/local/cuda-6.5/lib64:$LD_LIBRARY_PATH<br/>
 end<br/>
 7) source ~/.bashrc<br/>
-8) cuda-install-samples-6.5.sh <target_directory><br/>
-9) cd <target_directory>/NVIDIA_CUDA-6.5_Samples<br/>
+8) cuda-install-samples-6.5.sh target_directory<br/>
+9) cd target_directory/NVIDIA_CUDA-6.5_Samples<br/>
 10) make<br/>
 11) cd bin/x86_64/linux/release<br/>
 12) ./deviceQuery<br/>
