@@ -32,8 +32,8 @@ Frames/Period 2048
 Sample Rate 44100              
 Periods/Buffer 2               
 Port Maximum 256              
-Timeout 500
+Timeout 500                 
 
-
+http://dis-dot-dat.net/index.cgi?item=jacktuts/starting/compiling
 
                    
