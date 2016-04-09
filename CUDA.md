@@ -9,7 +9,7 @@ http://blog.daum.net/bagjunggyu/66
  
 ### CUDA install
 https://www.quantstart.com/articles/Installing-Nvidia-CUDA-on-Ubuntu-14-04-for-Linux-GPU-Computing        
-- sudo apt-get install cuda 대신 sudo apt-get install cuda-6-5
+- sudo apt-get install cuda 대신 sudo apt-get install cuda-6-5                 
 1) sudo apt-get install build-essential <br/>
 2) wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/cuda-repo-ubuntu1404_6.5-14_amd64.deb<br/>
 3) sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_amd64.deb<br/>
