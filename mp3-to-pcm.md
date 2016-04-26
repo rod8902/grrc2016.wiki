@@ -1,0 +1,1 @@
+mpg123 -s some_music.mp3 >some_music.pcm
